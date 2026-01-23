@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Skincare Brand Website</title>
+  <title>Skin by Zola</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Navbar -->
   <nav class="navbar">
     <h2>Skin by Zola</h2>
     <ul>
@@ -19,36 +19,174 @@
     </ul>
   </nav>
 
-  <!-- Hero -->
+  <!-- Hero Section -->
   <section id="home" class="hero">
-    <h1>Glow Naturally</h1>
-    <p>Premium skincare for every skin type.</p>
-    <a href="#" class="btn">Order on WhatsApp</a>
+    <div class="hero-content">
+      <h1>Glow Naturally</h1>
+      <p>Premium skincare for every skin type</p>
+      <a href="#" class="btn">Order on WhatsApp</a>
+    </div>
   </section>
 
-  <!-- Products -->
-  <section id="products">
+  <!-- Products Section -->
+  <section id="products" class="products">
     <h2>Our Products</h2>
-    <p>Coming soon...</p>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/product1.jpg" alt="Product 1">
+        <h3>Glow Serum</h3>
+        <p>KES 1,200</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+      <div class="product-card">
+        <img src="images/product2.jpg" alt="Product 2">
+        <h3>Moisturizing Cream</h3>
+        <p>KES 1,500</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+      <div class="product-card">
+        <img src="images/product3.jpg" alt="Product 3">
+        <h3>Natural Face Wash</h3>
+        <p>KES 900</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+    </div>
   </section>
 
-  <!-- Reviews -->
-  <section id="reviews">
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews">
     <h2>Customer Reviews</h2>
-    <p>Coming soon...</p>
+    <div class="review-slider">
+      <div class="review-card">
+        <p>"Love this skincare! My skin feels amazing."</p>
+        <h4>- Jane K.</h4>
+      </div>
+      <div class="review-card">
+        <p>"Quick delivery and quality products. Highly recommend!"</p>
+        <h4>- Mary W.</h4>
+      </div>
+      <div class="review-card">
+        <p>"The glow serum is magical. My skin has never looked better."</p>
+        <h4>- Faith M.</h4>
+      </div>
+    </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact">
-    <h2>Find Us</h2>
-    <p>Coming soon...</p>
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p>Or reach us on WhatsApp: <a href="https://wa.me/254700000000">0708727556</a></p>
   </section>
 
+  <!-- Footer -->
   <footer>
-    <p>&copy; 2025 Skin by Zola</p>
+    <p>&copy; 2026 Skin by Zola</p>
   </footer>
+
+  <!-- JS -->
   <script src="script.js"></script>
-
-
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skin by Zola</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2>Skin by Zola</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Glow Naturally</h1>
+      <p>Premium skincare for every skin type</p>
+      <a href="#" class="btn">Order on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/product1.jpg" alt="Product 1">
+        <h3>Glow Serum</h3>
+        <p>KES 1,200</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+      <div class="product-card">
+        <img src="images/product2.jpg" alt="Product 2">
+        <h3>Moisturizing Cream</h3>
+        <p>KES 1,500</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+      <div class="product-card">
+        <img src="images/product3.jpg" alt="Product 3">
+        <h3>Natural Face Wash</h3>
+        <p>KES 900</p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review-slider">
+      <div class="review-card">
+        <p>"Love this skincare! My skin feels amazing."</p>
+        <h4>- Jane K.</h4>
+      </div>
+      <div class="review-card">
+        <p>"Quick delivery and quality products. Highly recommend!"</p>
+        <h4>- Mary W.</h4>
+      </div>
+      <div class="review-card">
+        <p>"The glow serum is magical. My skin has never looked better."</p>
+        <h4>- Faith M.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p>Or reach us on WhatsApp: <a href="https://wa.me/254700000000">0708727556</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Skin by Zola</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+
+  
