@@ -1,124 +1,132 @@
-/* Reset and base */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Arial', sans-serif;
-}
-
+/* BASE STYLES */
 body {
-    background-color: #fdf6ec; /* soft beige */
-    color: #4b3b2f; /* dark brown text */
-    line-height: 1.6;
-    font-size: 16px;
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f0e6; /* soft beige */
+  color: #4b2e2e; /* dark brown */
 }
 
-/* Main container */
-.container {
-    max-width: 900px;
-    margin: 40px auto;
-    background-color: #ffffff; /* white block */
-    padding: 40px;
-    border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
-}
-
-/* Header */
+/* HEADER */
 header {
-    text-align: center;
-    margin-bottom: 30px;
+  background-color: #8b5e3c; /* deep brown */
+  color: white;
+  padding: 25px;
+  text-align: center;
 }
 
 header h1 {
-    font-size: 40px;
-    color: #4b3b2f;
-    margin-bottom: 10px;
+  font-size: 2.5em;
 }
 
 header p {
-    font-size: 18px;
-    color: #a9746e; /* soft brown tagline */
+  font-size: 1.2em;
+  color: #ffd1dc; /* soft baby pink subtitle */
 }
 
-/* Character section */
-.about {
-    background-color: #f5efe6; /* light beige block */
-    padding: 20px 25px;
-    border-left: 5px solid #a9746e;
-    border-radius: 8px;
-    margin-bottom: 30px;
-    font-size: 16px;
+/* NAVIGATION */
+nav {
+  background-color: #ffe4e6; /* baby pink nav */
+  padding: 12px;
+  text-align: center;
 }
 
-/* Skills */
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 30px;
+nav a {
+  text-decoration: none;
+  color: #4b2e2e;
+  margin: 0 18px;
+  font-weight: bold;
+  font-size: 1.1em;
 }
 
-.skill {
-    background-color: #e8d7c3;
-    padding: 8px 16px;
-    border-radius: 20px;
-    font-weight: bold;
-    color: #4b3b2f;
-    transition: transform 0.2s;
+nav a:hover {
+  color: #8b5e3c;
+  border-bottom: 2px solid #8b5e3c;
 }
 
-.skill:hover {
-    transform: scale(1.1);
+/* MAIN CONTENT */
+.container {
+  padding: 40px 20px;
+  text-align: center;
 }
 
-/* Contact */
-.contact {
-    margin-bottom: 30px;
-    font-size: 16px;
+.card {
+  background-color: white;
+  max-width: 700px;
+  margin: 25px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.contact a {
-    color: #a9746e;
-    text-decoration: none;
-    font-weight: bold;
-    margin-right: 20px;
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
 }
 
-.contact a:hover {
-    text-decoration: underline;
+/* HEADINGS */
+h1, h2, h3 {
+  color: #8b5e3c; /* brown */
 }
 
-/* Projects */
-.project {
-    background-color: #fdf6ec;
-    padding: 20px 25px;
-    border-radius: 10px;
-    margin-bottom: 20px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-    transition: transform 0.2s, box-shadow 0.2s;
+h2 {
+  margin-bottom: 20px;
 }
 
-.project:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+/* SKILLS LIST */
+.skills-list {
+  list-style: none;
+  padding: 0;
 }
 
-.project h3 {
-    color: #4b3b2f;
-    margin-bottom: 10px;
+.skills-list li {
+  background-color: #ffe4e6; /* baby pink skill block */
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #4b2e2e;
+  transition: background-color 0.2s;
 }
 
-.project a {
-    display: inline-block;
-    margin-top: 10px;
-    color: #ffffff;
-    background-color: #a9746e;
-    padding: 8px 15px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
+.skills-list li:hover {
+  background-color: #ffd1dc;
 }
 
-.project a:hover {
-    background-color: #8b5c4b;
+/* PROJECT BUTTONS */
+.project-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+  flex-wrap: wrap;
 }
+
+.project-buttons a {
+  text-decoration: none;
+  background-color: #8b5e3c; /* deep brown */
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: transform 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.project-buttons a:hover {
+  background-color: #ffd1dc; /* baby pink hover */
+  color: #4b2e2e;
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  background-color: #8b5e3c;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+  font-size: 0.95em;
+}
+
+
+
